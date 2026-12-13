@@ -1,0 +1,193 @@
+/* ===== 全局背景与字体 ===== */
+.root {
+    -fx-background-color: #faf8ef;
+    -fx-font-family: "Microsoft YaHei";
+}
+
+.game-root {
+    -fx-padding: 14 18 14 18;
+}
+
+/* ===== 顶部区域 ===== */
+.title {
+    -fx-font-size: 46px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #776e65;
+}
+
+.subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: #776e65;
+}
+
+.score-box {
+    -fx-background-color: #bbada0;
+    -fx-background-radius: 6;
+    -fx-padding: 6 20 8 20;
+    -fx-min-width: 84;
+    -fx-alignment: center;
+}
+
+.score-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #eee4da;
+}
+
+.score-value {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.game-button {
+    -fx-background-color: #8f7a66;
+    -fx-background-radius: 6;
+    -fx-text-fill: #f9f6f2;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 8 18 8 18;
+    -fx-cursor: hand;
+}
+
+.game-button:hover {
+    -fx-background-color: #9f8b77;
+}
+
+/* 棋盘尺寸选择器 */
+.size-label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #776e65;
+}
+
+.size-combo {
+    -fx-background-color: #bbada0;
+    -fx-background-radius: 6;
+    -fx-pref-width: 92;
+    -fx-min-height: 34;
+    -fx-pref-height: 34;
+    -fx-cursor: hand;
+}
+
+.size-combo > .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #f9f6f2;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 4 2 4 8;
+}
+
+.size-combo .arrow-button {
+    -fx-background-color: transparent;
+}
+
+.size-combo .arrow {
+    -fx-background-color: #f9f6f2;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #faf8ef;
+    -fx-border-color: #bbada0;
+    -fx-border-width: 1;
+}
+
+.combo-box-popup .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #776e65;
+    -fx-font-size: 13px;
+    -fx-padding: 5 14 5 14;
+}
+
+.combo-box-popup .list-cell:filled:hover,
+.combo-box-popup .list-cell:filled:selected {
+    -fx-background-color: #8f7a66;
+    -fx-text-fill: #f9f6f2;
+}
+
+/* ===== 棋盘 ===== */
+.board {
+    -fx-background-color: #bbada0;
+    -fx-background-radius: 6;
+}
+
+.cell {
+    -fx-background-color: #cdc1b4;
+    -fx-background-radius: 6;
+}
+
+/* 方块通用文字样式 */
+.tile {
+    -fx-font-family: "Segoe UI";
+    -fx-font-weight: bold;
+}
+
+/* 方块配色（声明顺序在 .cell 之后，覆盖空格底色） */
+.tile-2    { -fx-background-color: #eee4da; -fx-text-fill: #776e65; }
+.tile-4    { -fx-background-color: #ede0c8; -fx-text-fill: #776e65; }
+.tile-8    { -fx-background-color: #f2b179; -fx-text-fill: #f9f6f2; }
+.tile-16   { -fx-background-color: #f59563; -fx-text-fill: #f9f6f2; }
+.tile-32   { -fx-background-color: #f67c5f; -fx-text-fill: #f9f6f2; }
+.tile-64   { -fx-background-color: #f65e3b; -fx-text-fill: #f9f6f2; }
+.tile-128  { -fx-background-color: #edcf72; -fx-text-fill: #f9f6f2; }
+.tile-256  { -fx-background-color: #edcc61; -fx-text-fill: #f9f6f2; }
+.tile-512  { -fx-background-color: #edc850; -fx-text-fill: #f9f6f2; }
+.tile-1024 { -fx-background-color: #edc53f; -fx-text-fill: #f9f6f2; }
+.tile-2048 { -fx-background-color: #edc22e; -fx-text-fill: #f9f6f2; }
+.tile-super { -fx-background-color: #3c3a32; -fx-text-fill: #f9f6f2; }
+
+/*
+ * 字号随棋盘尺寸与位数递减：
+ * lg = 1-2 位，md = 3 位，sm = 4 位，xs = 5 位及以上
+ */
+.board-size-4 .tile-font-lg { -fx-font-size: 48px; }
+.board-size-4 .tile-font-md { -fx-font-size: 40px; }
+.board-size-4 .tile-font-sm { -fx-font-size: 32px; }
+.board-size-4 .tile-font-xs { -fx-font-size: 24px; }
+
+.board-size-5 .tile-font-lg { -fx-font-size: 36px; }
+.board-size-5 .tile-font-md { -fx-font-size: 30px; }
+.board-size-5 .tile-font-sm { -fx-font-size: 25px; }
+.board-size-5 .tile-font-xs { -fx-font-size: 19px; }
+
+.board-size-6 .tile-font-lg { -fx-font-size: 30px; }
+.board-size-6 .tile-font-md { -fx-font-size: 25px; }
+.board-size-6 .tile-font-sm { -fx-font-size: 20px; }
+.board-size-6 .tile-font-xs { -fx-font-size: 15px; }
+
+.board-size-7 .tile-font-lg { -fx-font-size: 25px; }
+.board-size-7 .tile-font-md { -fx-font-size: 20px; }
+.board-size-7 .tile-font-sm { -fx-font-size: 16px; }
+.board-size-7 .tile-font-xs { -fx-font-size: 13px; }
+
+.board-size-8 .tile-font-lg { -fx-font-size: 22px; }
+.board-size-8 .tile-font-md { -fx-font-size: 18px; }
+.board-size-8 .tile-font-sm { -fx-font-size: 14px; }
+.board-size-8 .tile-font-xs { -fx-font-size: 11px; }
+
+.hint {
+    -fx-font-size: 13px;
+    -fx-text-fill: #776e65;
+}
+
+/* ===== 胜利 / 失败遮罩 ===== */
+.overlay {
+    -fx-background-color: rgba(238, 228, 218, 0.75);
+}
+
+.overlay-panel {
+    -fx-background-color: #faf8ef;
+    -fx-background-radius: 10;
+    -fx-padding: 26 36 26 36;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.18), 24, 0.1, 0, 6);
+}
+
+.overlay-title {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #776e65;
+}
+
+.overlay-message {
+    -fx-font-size: 16px;
+    -fx-text-fill: #776e65;
+}
